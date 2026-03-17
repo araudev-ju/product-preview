@@ -1,0 +1,131 @@
+:root{
+    --fontPrimary: "Montserrat", sans-serif;  
+    --fontSecondary: "Fraunces", sans-serif;
+    --Green500: hsl(158, 36%, 37%);
+    --Green700: hsl(158, 42%, 18%);
+    --Black: hsl(212, 21%, 14%);
+    --Grey: hsl(228, 12%, 48%);
+    --Cream: hsl(30, 38%, 92%);
+    --White: hsl(0, 0%, 100%);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: var(--Cream);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    width: 500px;
+    height: 390px;
+    background-color: var(--White);
+    border-radius: 10px;
+    display: flex;
+    margin: 10px;
+    overflow: hidden;
+}
+
+.container-imagem{
+    width: 52%;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+.container-imagem-mobile{
+    display: none;
+}
+
+.conteudo-perfume{
+    font-family: var(--fontPrimary);
+    font-weight: 500;
+    color: var(--Grey);
+    margin: 40px 0 0 30px;
+    font-size: 15px;
+}
+
+.container-text{
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.conteudo-text{
+    font-family: var(--fontSecondary);
+    font-weight: 700;
+    color: var(--Black);
+    font-size: 25px;
+    display: flex;
+    margin: 20px 20px 0 30px;
+}
+
+.conteudo-p{
+    font-family: var(--fontPrimary);
+    font-weight: 500;
+    color: var(--Grey);
+    margin: 20px 20px 0 30px;
+    font-size: 14px;
+}
+
+.conteudo-price{
+    font-family: var(--fontSecondary);
+    font-weight: 700;
+    color: var(--Green500);
+    margin: 10px 20px 0 30px;
+    font-size: 25px;
+    
+}
+
+.conteudo-price-last{
+    font-family: var(--fontPrimary);
+    font-weight: 500;
+    color: var(--Grey);
+    margin: -20px 0px 0px 150px;
+    font-size: 10px;
+}
+
+.conteudo-buttom{
+    background-color: var(--Green500);
+    width: 180px;
+    height: 40px;
+    margin: 20px 0 0 30px;
+    border: none;
+    border-radius: 10px;
+    color: var(--White);
+    font-family: var(--fontSecondary);
+}
+
+.conteudo-cart-icon{
+    width: 10px;
+    margin: 0 5px 0 0;
+}
+
+@media (max-width: 600px) {
+    .container {
+        flex-direction: column;         
+        width: 340px; 
+        height: auto; 
+    }
+
+    .container-imagem-mobile{
+        display: block;
+        width: 100%;
+        border-radius: 10px 10px 0 0;
+        object-fit: cover;
+    }
+
+    .container-imagem {
+        display: none;
+    }
+
+    .conteudo-buttom {
+        width: 80%;
+        margin-bottom: 30px; 
+    }
+}
